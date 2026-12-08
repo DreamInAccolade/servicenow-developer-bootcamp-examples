@@ -80,3 +80,7 @@ Each lecture folder has a README explaining where to run each file.
 ### Section 8: Security for developers
 
 - [Lecture 8.3: ACL scripting](section-08-security-for-developers/lecture-8.3-acl-scripting/) (2 examples)
+
+### Section 9: Flow Designer for developers
+
+- [Lecture 9.3: Custom actions with script steps](section-09-flow-designer-for-developers/lecture-9.3-custom-actions-with-script-steps/) (2 examples)
