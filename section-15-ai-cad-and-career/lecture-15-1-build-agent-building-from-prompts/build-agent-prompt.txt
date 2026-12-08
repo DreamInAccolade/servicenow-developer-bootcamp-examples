@@ -1,0 +1,15 @@
+# Lecture 15.1: Build Agent: building from prompts
+# Example: Be specific, like a user story
+# Where: Build Agent > prompt
+# [Key Idea] lines 1-2: Scope, table and field names: no guessing
+# [Best Practice] lines 3-6: Behaviour as rules, with the edge case
+# [Tip] lines 7-8: Your standards, and what not to touch
+
+In the Help Desk Plus app (scope x_hdp), add a feature:
+- New field on x_hdp_request: warranty_claim (true/false).
+- When an agent sets it to true, and the asset has warranty_end
+  in the future, add a work note: 'Warranty claim opened'.
+- If warranty_end is in the past, block the save with a clear
+  error message.
+- Use a Script Include for the date check, not inline code.
+- Do not change any existing ACLs.

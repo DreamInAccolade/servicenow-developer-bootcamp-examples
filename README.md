@@ -152,6 +152,15 @@ All the code shown in the course, organized by section and lecture, plus a start
 - Lecture 14.5: Agent workspace and portal (no code)
 - Lecture 14.6: Tests, release and portfolio demo (no code)
 
+### Section 15: AI, CAD and career ([folder](section-15-ai-cad-and-career/))
+
+- [Lecture 15.1: Build Agent: building from prompts](section-15-ai-cad-and-career/lecture-15-1-build-agent-building-from-prompts/)
+- [Lecture 15.2: AI Agent Studio: your first AI agent](section-15-ai-cad-and-career/lecture-15-2-ai-agent-studio-your-first-ai-agent/)
+- [Lecture 15.3: Reviewing AI-generated work safely](section-15-ai-cad-and-career/lecture-15-3-reviewing-ai-generated-work-safely/)
+- Lecture 15.4: The CAD exam (no code)
+- Lecture 15.6: Developer portfolio and interviews (no code)
+- Lecture 15.7: Next steps (no code)
+
 ## Licence
 
 The code in this repository is released under the MIT licence (see [LICENSE](LICENSE)). Course videos and slides are not included and are not licensed for reuse.
