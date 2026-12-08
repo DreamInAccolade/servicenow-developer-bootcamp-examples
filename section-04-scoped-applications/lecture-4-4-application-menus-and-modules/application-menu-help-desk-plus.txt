@@ -1,0 +1,13 @@
+# Lecture 4.4: Application menus and modules
+# Example: Help Desk Plus: four modules
+# Where: Application menu: Help Desk Plus
+# NOTE: the slide shortens names. Real names: Request = x_hdp_request, Asset = x_hdp_asset (scope prefix x_hdp; use your own if it differs).
+# [Key Idea] lines 2-3: Everyone with the user role sees these
+# [Key Idea] lines 4-5: Only agents see the work queue and assets
+# [Tip] lines 2-2: A filter like Opened by is (dynamic) Me
+
+Module             Opens                            Roles
+My Requests        x_hdp_request list, mine         x_hdp.user
+Create Request     x_hdp_request new record         x_hdp.user
+Open Requests      x_hdp_request list, active       x_hdp.agent
+Assets             x_hdp_asset list                 x_hdp.agent

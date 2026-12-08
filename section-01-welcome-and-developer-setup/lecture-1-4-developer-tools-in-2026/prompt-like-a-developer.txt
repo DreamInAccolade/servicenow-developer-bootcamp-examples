@@ -1,0 +1,13 @@
+# Lecture 1.4: Developer tools in 2026
+# Example: Prompt like a developer
+# Where: Build Agent prompt
+# [Be Specific] lines 1-1: Name the table and what it extends
+# [Be Specific] lines 2-4: List fields with their types and rules
+# [Mistake] lines 5-6: Always review what it builds before you keep it
+
+Create a table called Equipment Request that extends Task.
+Add fields: item (choice: laptop, monitor, headset),
+needed_by (date) and justification (string, 500).
+Make needed_by mandatory.
+Add a business rule: if item is laptop,
+set assignment group to Hardware.

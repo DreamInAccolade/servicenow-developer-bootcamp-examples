@@ -1,0 +1,16 @@
+# Lecture 1.5: The capstone app
+# Example: The data model, at a glance
+# Where: Help Desk Plus | core tables
+# NOTE: the slide shortens names. Real names: Request = x_hdp_request, Asset = x_hdp_asset (scope prefix x_hdp; use your own if it differs).
+# [Key Idea] lines 1-4: Extending Task gives numbers, states and assignment for free
+# [Why] lines 4-4: Logic lives in rules and Script Includes, not in people's heads
+# [Key Idea] lines 6-8: References link tables, just like foreign keys
+
+x_hdp_request     extends task
+  item            choice     laptop | monitor | headset
+  needed_by       date       mandatory
+  vip             true/false set by a business rule
+
+x_hdp_asset       stand-alone table
+  serial_number   string     unique
+  assigned_to     reference  -> sys_user

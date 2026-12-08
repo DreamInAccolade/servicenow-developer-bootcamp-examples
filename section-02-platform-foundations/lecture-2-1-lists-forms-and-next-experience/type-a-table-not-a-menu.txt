@@ -1,0 +1,11 @@
+# Lecture 2.1: Lists, forms and Next Experience
+# Example: Type a table, not a menu
+# Where: All menu > filter box
+# [Tip] lines 1-1: Any table name works, not just incident
+# [Key Idea] lines 2-2: Capital letters open a new browser tab
+# [Tip] lines 3-4: Jump straight to a blank form
+
+incident.list     // incident list, this tab
+incident.LIST     // incident list, new tab
+incident.do       // new incident form
+incident.FORM     // new incident form, new tab

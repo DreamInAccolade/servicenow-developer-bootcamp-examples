@@ -1,0 +1,14 @@
+# Lecture 2.3: Extension, references and the schema map
+# Example: Limit what users can pick
+# Where: Dictionary entry > Reference qualifier
+# [Tip] lines 1-2: Hide inactive users from the list
+# [Key Idea] lines 4-4: Reuse a dynamic filter option
+# [Key Idea] lines 6-7: Filter based on the current record
+
+// Simple: built with the condition builder
+active=true
+
+// Dynamic: a stored, reusable filter option
+
+// Advanced: a short script
+javascript:'active=true^company=' + current.company;

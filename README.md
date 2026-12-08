@@ -1,95 +1,122 @@
-# ServiceNow Developer Bootcamp: code examples
+# ServiceNow Developer Bootcamp: code and labs
 
-Every code example shown in the course, organized by section and lecture.
-Each lecture folder has a README explaining where to run each file.
+All the code shown in the course, organized by section and lecture, plus a starter and a solution for every lab.
 
-## Before you run anything
+## How to use this repo
 
-- Use your own free Personal Developer Instance, never production.
-- Names like `x_hdp_...` are simplified: replace them with your app's real scope.
-- Scripts marked scope Help Desk Plus use modern JavaScript (ES12): pick your app's scope in Scripts - Background.
-- In each file, the header comments count line numbers from the first line of code.
-- Lab solutions (update sets) are added in `labs/` as they are released.
+- Each section folder has a README with a table of its lectures and files.
+- Each file starts with a header: the lecture, where it goes in ServiceNow (record type, table, when), the scope, and the key lines explained in the video.
+- Labs: try `starter/` first (stubs with TODOs), then compare with `solution/`.
+- Copy code into your instance by hand: reading it as you type is part of learning it.
+
+## Prerequisites
+
+- A free ServiceNow Personal Developer Instance (PDI) on the **Brazil** release, from the ServiceNow Developer site. Never use a company or production instance for these exercises.
+- The **Help Desk Plus** scoped application (scope prefix `x_hdp`), built during the course.
+- Server scripts in the Help Desk Plus scope use modern JavaScript (ES12): in Scripts - Background, pick the app's scope.
+- Client scripts (and global scripts) stay in classic ES5: `var`, `function`, no arrow functions.
+- Slides sometimes shorten names. Real table names: `x_hdp_request` (Request) and `x_hdp_asset` (Asset).
+
+## Resources
+
+- [resources/assets.csv](resources/assets.csv): 200 sample assets for the import lectures (10.6, 10.7), with a few messy rows on purpose. Regenerate it with `python resources/make_assets_csv.py assets.csv`.
 
 ## Contents
 
+### Section 1: Welcome and developer setup ([folder](section-01-welcome-and-developer-setup/))
 
-### Section 1: Welcome and developer setup
+- Lecture 1.1: Meet your instructor (no code)
+- Lecture 1.2: ServiceNow for Developers (no code)
+- Lecture 1.3: Get your free Personal Developer Instance (no code)
+- [Lecture 1.4: Developer tools in 2026](section-01-welcome-and-developer-setup/lecture-1-4-developer-tools-in-2026/)
+- [Lecture 1.5: The capstone app](section-01-welcome-and-developer-setup/lecture-1-5-the-capstone-app/)
 
-- [Lecture 1.4: Developer tools in 2026](section-01-welcome-and-developer-setup/lecture-1.4-developer-tools-in-2026/) (5 examples)
-- [Lecture 1.5: The capstone app](section-01-welcome-and-developer-setup/lecture-1.5-the-capstone-app/) (1 example)
+### Section 2: Platform foundations ([folder](section-02-platform-foundations/))
 
-### Section 2: Platform foundations
+- [Lecture 2.1: Lists, forms and Next Experience](section-02-platform-foundations/lecture-2-1-lists-forms-and-next-experience/)
+- Lecture 2.1b: Quick start: create the Help Desk Plus app (no code)
+- [Lecture 2.2: Tables, fields and the dictionary](section-02-platform-foundations/lecture-2-2-tables-fields-and-the-dictionary/)
+- [Lecture 2.3: Extension, references and the schema map](section-02-platform-foundations/lecture-2-3-extension-references-and-the-schema-map/)
+- [Lecture 2.4: Users, groups and roles](section-02-platform-foundations/lecture-2-4-users-groups-and-roles/)
+- [Lecture 2.5: Update sets](section-02-platform-foundations/lecture-2-5-update-sets/)
+- [Lecture 2.6: Lab: build the data model](section-02-platform-foundations/lecture-2-6-lab-build-the-data-model/) · **lab**
 
-- [Lecture 2.1: Lists, forms and Next Experience](section-02-platform-foundations/lecture-2.1-lists-forms-and-next-experience/) (4 examples)
-- [Lecture 2.2: Tables, fields and the dictionary](section-02-platform-foundations/lecture-2.2-tables-fields-and-the-dictionary/) (3 examples)
-- [Lecture 2.3: Extension, references and the schema map](section-02-platform-foundations/lecture-2.3-extension-references-and-the-schema-map/) (4 examples)
-- [Lecture 2.4: Users, groups and roles](section-02-platform-foundations/lecture-2.4-users-groups-and-roles/) (3 examples)
-- [Lecture 2.5: Update sets](section-02-platform-foundations/lecture-2.5-update-sets/) (1 example)
-- [Lecture 2.6: Lab: build the data model](section-02-platform-foundations/lecture-2.6-lab-build-the-data-model/) (4 examples)
+### Section 3: JavaScript for ServiceNow ([folder](section-03-javascript-for-servicenow/))
 
-### Section 3: JavaScript for ServiceNow
+- [Lecture 3.1: Where scripts run](section-03-javascript-for-servicenow/lecture-3-1-where-scripts-run/)
+- [Lecture 3.2: Variables, conditions and loops](section-03-javascript-for-servicenow/lecture-3-2-variables-conditions-and-loops/)
+- [Lecture 3.3: Functions, objects, arrays and JSON](section-03-javascript-for-servicenow/lecture-3-3-functions-objects-arrays-and-json/)
+- [Lecture 3.4: Background scripts safely](section-03-javascript-for-servicenow/lecture-3-4-background-scripts-safely/)
+- [Lecture 3.5: Modern JavaScript in scoped apps](section-03-javascript-for-servicenow/lecture-3-5-modern-javascript-in-scoped-apps/)
+- [Lecture 3.6: Lab: your first useful script](section-03-javascript-for-servicenow/lecture-3-6-lab-your-first-useful-script/) · **lab**
 
-- [Lecture 3.1: Where scripts run](section-03-javascript-for-servicenow/lecture-3.1-where-scripts-run/) (1 example)
-- [Lecture 3.2: Variables, conditions and loops](section-03-javascript-for-servicenow/lecture-3.2-variables-conditions-and-loops/) (4 examples)
-- [Lecture 3.3: Functions, objects, arrays and JSON](section-03-javascript-for-servicenow/lecture-3.3-functions-objects-arrays-and-json/) (4 examples)
-- [Lecture 3.4: Background scripts safely](section-03-javascript-for-servicenow/lecture-3.4-background-scripts-safely/) (2 examples)
-- [Lecture 3.5: Modern JavaScript in scoped apps](section-03-javascript-for-servicenow/lecture-3.5-modern-javascript-in-scoped-apps/) (1 example)
-- [Lecture 3.6: Lab: your first useful script](section-03-javascript-for-servicenow/lecture-3.6-lab-your-first-useful-script/) (3 examples)
+### Section 4: Scoped applications ([folder](section-04-scoped-applications/))
 
-### Section 4: Scoped applications
+- [Lecture 4.1: Global vs scoped](section-04-scoped-applications/lecture-4-1-global-vs-scoped/)
+- [Lecture 4.2: Your app in ServiceNow Studio](section-04-scoped-applications/lecture-4-2-your-app-in-servicenow-studio/)
+- [Lecture 4.3: Code-first with the ServiceNow SDK and Fluent](section-04-scoped-applications/lecture-4-3-code-first-with-the-servicenow-sdk-and-fluent/)
+- [Lecture 4.4: Application menus and modules](section-04-scoped-applications/lecture-4-4-application-menus-and-modules/)
+- [Lecture 4.5: Cross-scope access and properties](section-04-scoped-applications/lecture-4-5-cross-scope-access-and-properties/)
+- [Lecture 4.6: Lab: scaffold Help Desk Plus](section-04-scoped-applications/lecture-4-6-lab-scaffold-help-desk-plus/) · **lab**
 
-- [Lecture 4.1: Global vs scoped](section-04-scoped-applications/lecture-4.1-global-vs-scoped/) (1 example)
-- [Lecture 4.2: Your app in ServiceNow Studio](section-04-scoped-applications/lecture-4.2-your-app-in-servicenow-studio/) (2 examples)
-- [Lecture 4.3: Code-first with the ServiceNow SDK and Fluent](section-04-scoped-applications/lecture-4.3-code-first-with-the-servicenow-sdk-and-fluent/) (2 examples)
-- [Lecture 4.4: Application menus and modules](section-04-scoped-applications/lecture-4.4-application-menus-and-modules/) (1 example)
-- [Lecture 4.5: Cross-scope access and properties](section-04-scoped-applications/lecture-4.5-cross-scope-access-and-properties/) (2 examples)
-- [Lecture 4.6: Lab: scaffold Help Desk Plus](section-04-scoped-applications/lecture-4.6-lab-scaffold-help-desk-plus/) (1 example)
+### Section 5: Server scripting I: business rules and GlideRecord ([folder](section-05-server-scripting-i-business-rules-and-gliderecord/))
 
-### Section 5: Server scripting I: business rules and GlideRecord
+- [Lecture 5.1: Business rules](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5-1-business-rules/)
+- [Lecture 5.2: current, previous and recursion](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5-2-current-previous-and-recursion/)
+- [Lecture 5.3: GlideRecord CRUD](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5-3-gliderecord-crud/)
+- [Lecture 5.4: Encoded queries and dot-walking](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5-4-encoded-queries-and-dot-walking/)
+- [Lecture 5.5: GlideAggregate](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5-5-glideaggregate/)
+- [Lecture 5.6: GlideRecordSecure and performance](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5-6-gliderecordsecure-and-performance/)
+- [Lecture 5.7: Lab: auto-assign VIP requests](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5-7-lab-auto-assign-vip-requests/) · **lab**
 
-- [Lecture 5.1: Business rules](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5.1-business-rules/) (1 example)
-- [Lecture 5.2: current, previous and recursion](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5.2-current-previous-and-recursion/) (2 examples)
-- [Lecture 5.3: GlideRecord CRUD](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5.3-gliderecord-crud/) (4 examples)
-- [Lecture 5.4: Encoded queries and dot-walking](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5.4-encoded-queries-and-dot-walking/) (3 examples)
-- [Lecture 5.5: GlideAggregate](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5.5-glideaggregate/) (2 examples)
-- [Lecture 5.6: GlideRecordSecure and performance](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5.6-gliderecordsecure-and-performance/) (2 examples)
-- [Lecture 5.7: Lab: auto-assign VIP requests](section-05-server-scripting-i-business-rules-and-gliderecord/lecture-5.7-lab-auto-assign-vip-requests/) (2 examples)
+### Section 6: Server scripting II ([folder](section-06-server-scripting-ii/))
 
-### Section 6: Server scripting II
+- [Lecture 6.1: GlideSystem (gs)](section-06-server-scripting-ii/lecture-6-1-glidesystem-gs/)
+- [Lecture 6.2: GlideDateTime and GlideDuration](section-06-server-scripting-ii/lecture-6-2-glidedatetime-and-glideduration/)
+- [Lecture 6.3: GlideElement](section-06-server-scripting-ii/lecture-6-3-glideelement/)
+- [Lecture 6.4: Script Includes](section-06-server-scripting-ii/lecture-6-4-script-includes/)
+- [Lecture 6.5: Events](section-06-server-scripting-ii/lecture-6-5-events/)
+- [Lecture 6.6: Scheduled jobs](section-06-server-scripting-ii/lecture-6-6-scheduled-jobs/)
+- [Lecture 6.7: Lab: SLA reminder engine](section-06-server-scripting-ii/lecture-6-7-lab-sla-reminder-engine/) · **lab**
 
-- [Lecture 6.1: GlideSystem (gs)](section-06-server-scripting-ii/lecture-6.1-glidesystem-gs/) (3 examples)
-- [Lecture 6.2: GlideDateTime and GlideDuration](section-06-server-scripting-ii/lecture-6.2-glidedatetime-and-glideduration/) (3 examples)
-- [Lecture 6.3: GlideElement](section-06-server-scripting-ii/lecture-6.3-glideelement/) (2 examples)
-- [Lecture 6.4: Script Includes](section-06-server-scripting-ii/lecture-6.4-script-includes/) (2 examples)
-- [Lecture 6.5: Events](section-06-server-scripting-ii/lecture-6.5-events/) (2 examples)
-- [Lecture 6.6: Scheduled jobs](section-06-server-scripting-ii/lecture-6.6-scheduled-jobs/) (1 example)
-- [Lecture 6.7: Lab: SLA reminder engine](section-06-server-scripting-ii/lecture-6.7-lab-sla-reminder-engine/) (3 examples)
+### Section 7: Client scripting ([folder](section-07-client-scripting/))
 
-### Section 7: Client scripting
+- [Lecture 7.1: Client scripts](section-07-client-scripting/lecture-7-1-client-scripts/)
+- [Lecture 7.2: GlideForm (g_form) in depth](section-07-client-scripting/lecture-7-2-glideform-g-form-in-depth/)
+- [Lecture 7.3: GlideUser (g_user) and g_scratchpad](section-07-client-scripting/lecture-7-3-glideuser-g-user-and-g-scratchpad/)
+- [Lecture 7.4: UI policies vs client scripts](section-07-client-scripting/lecture-7-4-ui-policies-vs-client-scripts/)
+- [Lecture 7.5: UI Actions](section-07-client-scripting/lecture-7-5-ui-actions/)
+- [Lecture 7.6: GlideAjax](section-07-client-scripting/lecture-7-6-glideajax/)
+- [Lecture 7.7: Catalog client scripts](section-07-client-scripting/lecture-7-7-catalog-client-scripts/)
+- [Lecture 7.8: Lab: Escalate with GlideAjax](section-07-client-scripting/lecture-7-8-lab-escalate-with-glideajax/) · **lab**
 
-- [Lecture 7.1: Client scripts](section-07-client-scripting/lecture-7.1-client-scripts/) (2 examples)
-- [Lecture 7.2: GlideForm (g_form) in depth](section-07-client-scripting/lecture-7.2-glideform-g-form-in-depth/) (2 examples)
-- [Lecture 7.3: GlideUser (g_user) and g_scratchpad](section-07-client-scripting/lecture-7.3-glideuser-g-user-and-g-scratchpad/) (3 examples)
-- [Lecture 7.4: UI policies vs client scripts](section-07-client-scripting/lecture-7.4-ui-policies-vs-client-scripts/) (1 example)
-- [Lecture 7.5: UI Actions](section-07-client-scripting/lecture-7.5-ui-actions/) (2 examples)
-- [Lecture 7.6: GlideAjax](section-07-client-scripting/lecture-7.6-glideajax/) (2 examples)
-- [Lecture 7.7: Catalog client scripts](section-07-client-scripting/lecture-7.7-catalog-client-scripts/) (1 example)
-- [Lecture 7.8: Lab: Escalate with GlideAjax](section-07-client-scripting/lecture-7.8-lab-escalate-with-glideajax/) (3 examples)
+### Section 8: Security for developers ([folder](section-08-security-for-developers/))
 
-### Section 8: Security for developers
+- Lecture 8.1: Roles and the scoped security model (no code)
+- Lecture 8.2: ACLs: evaluation order (no code)
+- [Lecture 8.3: ACL scripting](section-08-security-for-developers/lecture-8-3-acl-scripting/)
+- Lecture 8.4: Deny-unless and query ACLs (no code)
+- [Lecture 8.5: Lab: secure the app and debug access](section-08-security-for-developers/lecture-8-5-lab-secure-the-app-and-debug-access/) · **lab**
 
-- [Lecture 8.3: ACL scripting](section-08-security-for-developers/lecture-8.3-acl-scripting/) (2 examples)
+### Section 9: Flow Designer for developers ([folder](section-09-flow-designer-for-developers/))
 
-### Section 9: Flow Designer for developers
+- Lecture 9.1: Flows, subflows and when to code (no code)
+- Lecture 9.2: Triggers, data pills and flow logic (no code)
+- [Lecture 9.3: Custom actions with script steps](section-09-flow-designer-for-developers/lecture-9-3-custom-actions-with-script-steps/)
+- Lecture 9.4: Approvals, errors and AI troubleshooting (no code)
+- Lecture 9.5: Integration Hub spokes (no code)
+- [Lecture 9.6: Lab: fulfilment flow with a custom action](section-09-flow-designer-for-developers/lecture-9-6-lab-fulfilment-flow-with-a-custom-action/) · **lab**
 
-- [Lecture 9.3: Custom actions with script steps](section-09-flow-designer-for-developers/lecture-9.3-custom-actions-with-script-steps/) (2 examples)
+### Section 10: Integrations ([folder](section-10-integrations/))
 
-### Section 10: Integrations
+- Lecture 10.1: Integration patterns (no code)
+- [Lecture 10.2: Table API and REST API Explorer](section-10-integrations/lecture-10-2-table-api-and-rest-api-explorer/)
+- [Lecture 10.3: Outbound REST Messages](section-10-integrations/lecture-10-3-outbound-rest-messages/)
+- [Lecture 10.4: Scripted REST APIs](section-10-integrations/lecture-10-4-scripted-rest-apis/)
+- [Lecture 10.5: Authentication: OAuth first](section-10-integrations/lecture-10-5-authentication-oauth-first/)
+- [Lecture 10.6: Import sets and transform scripts](section-10-integrations/lecture-10-6-import-sets-and-transform-scripts/)
+- [Lecture 10.7: Lab: two-way integration](section-10-integrations/lecture-10-7-lab-two-way-integration/) · **lab**
 
-- [Lecture 10.2: Table API and REST API Explorer](section-10-integrations/lecture-10.2-table-api-and-rest-api-explorer/) (1 example)
-- [Lecture 10.3: Outbound REST Messages](section-10-integrations/lecture-10.3-outbound-rest-messages/) (1 example)
-- [Lecture 10.4: Scripted REST APIs](section-10-integrations/lecture-10.4-scripted-rest-apis/) (2 examples)
-- [Lecture 10.5: Authentication: OAuth first](section-10-integrations/lecture-10.5-authentication-oauth-first/) (1 example)
-- [Lecture 10.6: Import sets and transform scripts](section-10-integrations/lecture-10.6-import-sets-and-transform-scripts/) (1 example)
-- [Lecture 10.7: Lab: two-way integration](section-10-integrations/lecture-10.7-lab-two-way-integration/) (2 examples)
+## Licence
+
+The code in this repository is released under the MIT licence (see [LICENSE](LICENSE)). Course videos and slides are not included and are not licensed for reuse.

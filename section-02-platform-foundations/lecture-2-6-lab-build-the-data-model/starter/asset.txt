@@ -1,0 +1,10 @@
+# Lecture 2.6: Lab: build the data model
+# Example: Asset
+# Where: x_hdp_asset (stand-alone table)
+# [Step] lines 1-1: No parent table this time
+# [Key Idea] lines 2-2: Unique: no two assets share a serial
+# [Tip] lines 5-5: Add a qualifier: active users only
+
+# TODO: No parent table this time
+# TODO: Unique: no two assets share a serial
+# TODO: Add a qualifier: active users only

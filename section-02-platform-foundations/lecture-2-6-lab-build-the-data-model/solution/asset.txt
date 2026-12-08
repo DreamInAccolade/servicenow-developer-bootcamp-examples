@@ -1,0 +1,13 @@
+# Lecture 2.6: Lab: build the data model
+# Example: Asset
+# Where: x_hdp_asset (stand-alone table)
+# [Step] lines 1-1: No parent table this time
+# [Key Idea] lines 2-2: Unique: no two assets share a serial
+# [Tip] lines 5-5: Add a qualifier: active users only
+
+x_hdp_asset       stand-alone table
+  serial_number   string      unique, mandatory
+  model           string
+  type            choice      laptop | monitor | headset
+  assigned_to     reference   -> sys_user
+  in_repair       true/false  default false

@@ -1,0 +1,12 @@
+# Lecture 4.2: Your app in ServiceNow Studio
+# Example: What defines your app
+# Where: Application record (sys_app) | example values
+# [Key Idea] lines 1-2: The scope is permanent: choose it carefully
+# [Best Practice] lines 3-3: Bump the version each time you release
+# [Tip] lines 4-5: Modern JS, and cross-scope access tracking
+
+Name              Help Desk Plus
+Scope             x_1234567_help_desk
+Version           1.0.0
+JavaScript Mode   ECMAScript 2021 (ES12)
+Runtime access    Tracking

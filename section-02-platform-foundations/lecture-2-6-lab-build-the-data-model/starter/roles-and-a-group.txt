@@ -1,0 +1,11 @@
+# Lecture 2.6: Lab: build the data model
+# Example: Roles and a group
+# Where: Roles
+# NOTE: the slide shortens names. Real names: Request = x_hdp_request, Asset = x_hdp_asset (scope prefix x_hdp; use your own if it differs).
+# [Key Idea] lines 1-3: Each role contains the one below it
+# [Best Practice] lines 5-5: Roles go on the group, not on people
+# [Mistake] lines 5-5: The group is data: it won't be in your update set
+
+# TODO: Each role contains the one below it
+# TODO: Roles go on the group, not on people
+# TODO: The group is data: it won't be in your update set

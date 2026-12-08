@@ -1,0 +1,14 @@
+# Lecture 2.4: Users, groups and roles
+# Example: Roles inside roles
+# Where: Help Desk Plus roles
+# NOTE: the slide shortens names. Real names: Request = x_hdp_request, Asset = x_hdp_asset (scope prefix x_hdp; use your own if it differs).
+# [Key Idea] lines 1-2: A manager automatically gets agent
+# [Best Practice] lines 3-3: Build small roles, then combine them
+# [Mistake] lines 5-6: Never test your app only as admin
+
+x_hdp.manager
+  contains  x_hdp.agent
+              contains  x_hdp.user
+
+admin
+  passes almost every role check

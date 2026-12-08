@@ -1,0 +1,11 @@
+# Lecture 2.1: Lists, forms and Next Experience
+# Example: Your filter is in the URL
+# Where: Browser address bar
+# [Key Idea] lines 2-2: table_list.do opens the list for that table
+# [Syntax] lines 3-3: The caret ^ means AND
+# [Tip] lines 4-4: Sorting is part of the query too
+
+https://<your-instance>.service-now.com/
+  incident_list.do?sysparm_query=
+  active=true^priority=1
+  ^ORDERBYDESCsys_created_on

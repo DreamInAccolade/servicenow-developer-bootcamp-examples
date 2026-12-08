@@ -1,0 +1,17 @@
+# Lecture 10.5: Authentication: OAuth first
+# Example: Get a token, then call
+# Where: HTTP > OAuth client credentials
+# NOTE: the slide shortens names. Real names: Request = x_hdp_request, Asset = x_hdp_asset (scope prefix x_hdp; use your own if it differs).
+# [Key Idea] lines 1-4: Trade the client ID and secret for a token
+# [Tip] lines 6-6: Short-lived: plan to refresh it
+# [Key Idea] lines 8-9: Every call carries the bearer token
+
+POST /oauth_token.do
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=client_credentials&client_id=...&client_secret=...
+
+// response: { "access_token": "eyJ...", "expires_in": 1799 }
+
+GET /api/x_hdp/v1/helpdesk/requests/HDP0001001
+Authorization: Bearer eyJ...

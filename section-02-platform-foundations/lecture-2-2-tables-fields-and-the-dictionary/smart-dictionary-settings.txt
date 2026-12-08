@@ -1,0 +1,14 @@
+# Lecture 2.2: Tables, fields and the dictionary
+# Example: Smart dictionary settings
+# Where: Dictionary entry > Default value / Attributes
+# [Tip] lines 1-2: Defaults can be a short script
+# [Tip] lines 4-6: Show email and title while users type
+# [Best Practice] lines 7-7: Make those extra columns searchable
+
+// Default value of a reference to sys_user
+javascript:gs.getUserID()
+
+// Attributes (comma separated, one string)
+ref_auto_completer=AJAXTableCompleter,
+ref_ac_columns=email;title,
+ref_ac_columns_search=true

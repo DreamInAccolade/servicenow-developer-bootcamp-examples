@@ -1,0 +1,14 @@
+# Lecture 2.6: Lab: build the data model
+# Example: Equipment Request
+# Where: x_hdp_request
+# NOTE: the slide shortens names. Real names: Request = x_hdp_request, Asset = x_hdp_asset (scope prefix x_hdp; use your own if it differs).
+# [Step] lines 1-1: Extend Task, and set a number prefix
+# [Tip] lines 2-3: Choice values in lowercase, labels for people
+# [Key Idea] lines 4-4: Read-only: a business rule will set it later
+# [Tip] lines 5-5: Create the Asset table first, or come back to this
+
+x_hdp_request     extends task
+  item            choice      laptop | monitor | headset
+  needed_by       date        mandatory
+  vip             true/false  read-only, default false
+  asset           reference   -> x_hdp_asset
