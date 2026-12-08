@@ -1,0 +1,13 @@
+# Limit what users can pick
+# Where: Dictionary entry  >  Reference qualifier
+# [TIP] code lines 1-2: Hide inactive users from the list
+# [KEY IDEA] code lines 4-4: Reuse a dynamic filter option
+# [KEY IDEA] code lines 6-7: Filter based on the current record
+
+// Simple: built with the condition builder
+active=true
+
+// Dynamic: a stored, reusable filter option
+
+// Advanced: a short script
+javascript:'active=true^company=' + current.company;

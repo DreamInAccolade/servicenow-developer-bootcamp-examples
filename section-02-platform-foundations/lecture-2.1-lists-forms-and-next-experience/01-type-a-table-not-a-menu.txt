@@ -1,0 +1,10 @@
+# Type a table, not a menu
+# Where: All menu  >  filter box
+# [TIP] code lines 1-1: Any table name works, not just incident
+# [KEY IDEA] code lines 2-2: Capital letters open a new browser tab
+# [TIP] code lines 3-4: Jump straight to a blank form
+
+incident.list     // incident list, this tab
+incident.LIST     // incident list, new tab
+incident.do       // new incident form
+incident.FORM     // new incident form, new tab

@@ -1,0 +1,11 @@
+# The operators you'll use most
+# Where: Encoded query cheat sheet
+# [SYNTAX] code lines 1-2: ^ is AND, ^OR is OR
+# [KEY IDEA] code lines 3-4: Operators are glued to the field name
+# [SYNTAX] code lines 5-5: ^NQ starts a second, separate block
+
+active=true^priority=1           // AND
+priority=1^ORpriority=2          // OR
+short_descriptionLIKEemail       // contains
+assigned_toISEMPTY               // is empty
+active=true^NQcategory=network   // new query

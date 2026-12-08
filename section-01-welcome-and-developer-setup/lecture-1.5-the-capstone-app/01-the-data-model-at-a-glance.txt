@@ -1,0 +1,14 @@
+# The data model, at a glance
+# Where: Help Desk Plus  ·  core tables (names simplified)
+# [KEY IDEA] code lines 1-4: Extending Task gives numbers, states and assignment for free
+# [WHY] code lines 4-4: Logic lives in rules and Script Includes, not in people's heads
+# [KEY IDEA] code lines 6-8: References link tables, just like foreign keys
+
+x_hdp_request     extends task
+  item            choice     laptop | monitor | headset
+  needed_by       date       mandatory
+  vip             true/false set by a business rule
+
+x_hdp_asset       stand-alone table
+  serial_number   string     unique
+  assigned_to     reference  -> sys_user

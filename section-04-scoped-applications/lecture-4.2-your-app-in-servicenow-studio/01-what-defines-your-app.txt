@@ -1,0 +1,11 @@
+# What defines your app
+# Where: Application record  (sys_app)  ·  example values
+# [KEY IDEA] code lines 1-2: The scope is permanent: choose it carefully
+# [BEST PRACTICE] code lines 3-3: Bump the version each time you release
+# [TIP] code lines 4-5: Modern JS, and cross-scope access tracking
+
+Name              Help Desk Plus
+Scope             x_1234567_help_desk
+Version           1.0.0
+JavaScript Mode   ECMAScript 2021 (ES12)
+Runtime access    Tracking
