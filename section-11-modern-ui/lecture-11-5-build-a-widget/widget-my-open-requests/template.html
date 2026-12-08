@@ -1,0 +1,21 @@
+<!--
+  Lecture 11.5: Build a widget
+  Where: Widget 'My open requests' > HTML template
+  Scope: Help Desk Plus (x_hdp). Service Portal widgets are ES5 (AngularJS 1.x on the client).
+  [Key Idea] lines 4-5: ng-repeat: one row per request, linked to its page
+  [Key Idea] lines 6-7: Double curly braces print values
+  [Best Practice] lines 9-10: Always design the empty state
+-->
+
+<div class="panel panel-default">
+  <div class="panel-heading">{{::options.title || 'My open requests'}}</div>
+  <div class="list-group">
+    <a class="list-group-item" ng-repeat="r in data.requests"
+       ng-href="?id=ticket&table=x_hdp_request&sys_id={{r.sys_id}}">
+      <strong>{{r.number}}</strong> {{r.summary}}
+      <span class="label label-info pull-right">{{r.state}}</span>
+    </a>
+    <div class="list-group-item" ng-if="!data.requests.length">
+      Nothing open. Nice!</div>
+  </div>
+</div>

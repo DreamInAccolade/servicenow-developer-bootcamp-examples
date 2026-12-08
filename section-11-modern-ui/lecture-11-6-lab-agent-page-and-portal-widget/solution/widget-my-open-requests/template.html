@@ -1,0 +1,39 @@
+<!--
+  Lecture 11.6: Lab: agent page and portal widget
+  Where: Widget 'My open requests' > HTML template
+  Scope: Help Desk Plus (x_hdp). Service Portal widgets are ES5 (AngularJS 1.x on the client).
+  Lab solution: the form panel-body is new; the list is from lecture 11.5.
+-->
+
+<div class="panel panel-default">
+  <div class="panel-heading">{{::options.title || 'My open requests'}}</div>
+  <div class="panel-body">
+    <div class="form-group">
+      <label for="hdp-summary">Summary</label>
+      <input id="hdp-summary" class="form-control" type="text" ng-model="c.summary">
+    </div>
+    <div class="form-group">
+      <label for="hdp-item">Item</label>
+      <select id="hdp-item" class="form-control" ng-model="c.item">
+        <option value="laptop">Laptop</option>
+        <option value="monitor">Monitor</option>
+        <option value="headset">Headset</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="hdp-needed-by">Needed by</label>
+      <input id="hdp-needed-by" class="form-control" type="date" ng-model="c.neededBy">
+    </div>
+    <button type="button" class="btn btn-primary" ng-click="c.submit()"
+            ng-disabled="!c.summary || !c.item || !c.neededBy">Raise request</button>
+  </div>
+  <div class="list-group">
+    <a class="list-group-item" ng-repeat="r in data.requests"
+       ng-href="?id=ticket&table=x_hdp_request&sys_id={{r.sys_id}}">
+      <strong>{{r.number}}</strong> {{r.summary}}
+      <span class="label label-info pull-right">{{r.state}}</span>
+    </a>
+    <div class="list-group-item" ng-if="!data.requests.length">
+      Nothing open. Nice!</div>
+  </div>
+</div>

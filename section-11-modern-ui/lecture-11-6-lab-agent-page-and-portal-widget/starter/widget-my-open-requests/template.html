@@ -1,0 +1,20 @@
+<!--
+  Lecture 11.6: Lab: agent page and portal widget
+  Where: Widget 'My open requests' > HTML template
+  Scope: Help Desk Plus (x_hdp). Service Portal widgets are ES5 (AngularJS 1.x on the client).
+-->
+
+<div class="panel panel-default">
+  <div class="panel-heading">{{::options.title || 'My open requests'}}</div>
+  <!-- TODO: a form with a summary input, an item select (laptop, monitor, headset) and a date input,
+       bound with ng-model to c.summary, c.item and c.neededBy, and a button that calls c.submit() -->
+  <div class="list-group">
+    <a class="list-group-item" ng-repeat="r in data.requests"
+       ng-href="?id=ticket&table=x_hdp_request&sys_id={{r.sys_id}}">
+      <strong>{{r.number}}</strong> {{r.summary}}
+      <span class="label label-info pull-right">{{r.state}}</span>
+    </a>
+    <div class="list-group-item" ng-if="!data.requests.length">
+      Nothing open. Nice!</div>
+  </div>
+</div>

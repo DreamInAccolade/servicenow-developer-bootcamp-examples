@@ -117,6 +117,15 @@ All the code shown in the course, organized by section and lecture, plus a start
 - [Lecture 10.6: Import sets and transform scripts](section-10-integrations/lecture-10-6-import-sets-and-transform-scripts/)
 - [Lecture 10.7: Lab: two-way integration](section-10-integrations/lecture-10-7-lab-two-way-integration/) · **lab**
 
+### Section 11: Modern UI ([folder](section-11-modern-ui/))
+
+- Lecture 11.1: Next Experience and UI Builder concepts (no code)
+- Lecture 11.2: Build a workspace page (no code)
+- [Lecture 11.3: Data resources, client scripts and UI interactions](section-11-modern-ui/lecture-11-3-data-resources-client-scripts-and-ui-interactions/)
+- Lecture 11.4: Service Portal architecture (no code)
+- [Lecture 11.5: Build a widget](section-11-modern-ui/lecture-11-5-build-a-widget/)
+- [Lecture 11.6: Lab: agent page and portal widget](section-11-modern-ui/lecture-11-6-lab-agent-page-and-portal-widget/) · **lab**
+
 ## Licence
 
 The code in this repository is released under the MIT licence (see [LICENSE](LICENSE)). Course videos and slides are not included and are not licensed for reuse.
