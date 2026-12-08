@@ -84,3 +84,12 @@ Each lecture folder has a README explaining where to run each file.
 ### Section 9: Flow Designer for developers
 
 - [Lecture 9.3: Custom actions with script steps](section-09-flow-designer-for-developers/lecture-9.3-custom-actions-with-script-steps/) (2 examples)
+
+### Section 10: Integrations
+
+- [Lecture 10.2: Table API and REST API Explorer](section-10-integrations/lecture-10.2-table-api-and-rest-api-explorer/) (1 example)
+- [Lecture 10.3: Outbound REST Messages](section-10-integrations/lecture-10.3-outbound-rest-messages/) (1 example)
+- [Lecture 10.4: Scripted REST APIs](section-10-integrations/lecture-10.4-scripted-rest-apis/) (2 examples)
+- [Lecture 10.5: Authentication: OAuth first](section-10-integrations/lecture-10.5-authentication-oauth-first/) (1 example)
+- [Lecture 10.6: Import sets and transform scripts](section-10-integrations/lecture-10.6-import-sets-and-transform-scripts/) (1 example)
+- [Lecture 10.7: Lab: two-way integration](section-10-integrations/lecture-10.7-lab-two-way-integration/) (2 examples)

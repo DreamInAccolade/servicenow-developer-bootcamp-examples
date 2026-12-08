@@ -1,0 +1,12 @@
+# GET open VIP requests
+# Where: HTTP  >  Table API  (names simplified)
+# [KEY IDEA] code lines 1-1: Table API URL, with our table
+# [BEST PRACTICE] code lines 2-4: Filter, choose fields, cap the size
+# [TIP] code lines 6-6: Ask for JSON back
+
+GET /api/now/table/x_hdp_request
+    ?sysparm_query=active=true^vip=true
+    &sysparm_fields=number,short_description,priority
+    &sysparm_limit=10
+
+Accept: application/json
