@@ -126,6 +126,23 @@ All the code shown in the course, organized by section and lecture, plus a start
 - [Lecture 11.5: Build a widget](section-11-modern-ui/lecture-11-5-build-a-widget/)
 - [Lecture 11.6: Lab: agent page and portal widget](section-11-modern-ui/lecture-11-6-lab-agent-page-and-portal-widget/) · **lab**
 
+### Section 12: Testing, debugging and performance ([folder](section-12-testing-debugging-and-performance/))
+
+- [Lecture 12.1: Automated Test Framework: first test](section-12-testing-debugging-and-performance/lecture-12-1-automated-test-framework-first-test/)
+- Lecture 12.2: ATF for forms, APIs and code coverage (no code)
+- [Lecture 12.3: Debugging, with and without AI](section-12-testing-debugging-and-performance/lecture-12-3-debugging-with-and-without-ai/)
+- [Lecture 12.4: Performance](section-12-testing-debugging-and-performance/lecture-12-4-performance/)
+- [Lecture 12.5: Best practices and Instance Scan](section-12-testing-debugging-and-performance/lecture-12-5-best-practices-and-instance-scan/)
+- [Lecture 12.6: Lab: test suite for the app](section-12-testing-debugging-and-performance/lecture-12-6-lab-test-suite-for-the-app/) · **lab**
+
+### Section 13: Source control and deployment ([folder](section-13-source-control-and-deployment/))
+
+- Lecture 13.1: Deployment options (no code)
+- [Lecture 13.2: Git source control](section-13-source-control-and-deployment/lecture-13-2-git-source-control/)
+- Lecture 13.3: Branching, teamwork and developer sandboxes (no code)
+- Lecture 13.4: Publishing and installing apps (no code)
+- [Lecture 13.5: Lab: push the app to GitHub](section-13-source-control-and-deployment/lecture-13-5-lab-push-the-app-to-github/) · **lab**
+
 ## Licence
 
 The code in this repository is released under the MIT licence (see [LICENSE](LICENSE)). Course videos and slides are not included and are not licensed for reuse.
