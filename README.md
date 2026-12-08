@@ -143,6 +143,15 @@ All the code shown in the course, organized by section and lecture, plus a start
 - Lecture 13.4: Publishing and installing apps (no code)
 - [Lecture 13.5: Lab: push the app to GitHub](section-13-source-control-and-deployment/lecture-13-5-lab-push-the-app-to-github/) · **lab**
 
+### Section 14: Capstone ([folder](section-14-capstone/))
+
+- Lecture 14.1: Requirements and design (no code)
+- Lecture 14.2: Data model and security (no code)
+- [Lecture 14.3: Server logic and flows](section-14-capstone/lecture-14-3-server-logic-and-flows/)
+- Lecture 14.4: Integration and API (no code)
+- Lecture 14.5: Agent workspace and portal (no code)
+- Lecture 14.6: Tests, release and portfolio demo (no code)
+
 ## Licence
 
 The code in this repository is released under the MIT licence (see [LICENSE](LICENSE)). Course videos and slides are not included and are not licensed for reuse.
