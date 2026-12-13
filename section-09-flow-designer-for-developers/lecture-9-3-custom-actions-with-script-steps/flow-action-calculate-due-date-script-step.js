@@ -6,8 +6,9 @@
 // [Key Idea] lines 1-1: inputs and outputs: no current here
 // [Best Practice] lines 2-3: Thin step: call the Script Include
 // [Tip] lines 3-3: Map step outputs to action outputs
+// [Gotcha] line 3: a flow reads a Date/Time string in the time zone of the user it runs as. The Script Include returns UTC, so convert it to local time here, or the due date shifts by your UTC offset (with Run as System user, by the system time zone).
 
 (function execute(inputs, outputs) {
-  const calc = new DueDateCalculator();
-  outputs.due_date = calc.addBusinessDays(inputs.start, inputs.days);
+  const due = new DueDateCalculator().addBusinessDays(inputs.start, inputs.days);
+  outputs.due_date = new GlideDateTime(due).getDisplayValueInternal(); // flows read local time
 })(inputs, outputs);
