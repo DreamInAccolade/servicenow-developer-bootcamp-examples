@@ -19,7 +19,7 @@ All the code shown in the course, organized by section and lecture, plus a start
 
 ## Resources
 
-- [resources/assets.csv](resources/assets.csv): 200 sample assets for the import lectures (10.6, 10.7), with a few messy rows on purpose. Regenerate it with `python resources/make_assets_csv.py assets.csv`.
+- [resources/assets.csv](resources/assets.csv): 200 sample assets for the import lectures (10.6, 10.7), with a few messy rows on purpose.
 
 ## Contents
 
